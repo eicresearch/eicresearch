@@ -1,0 +1,117 @@
+/* Change these to restyle the whole site */
+:root {
+  --accent: #91493e;      /* Cherokee Red (PPG "Wright Cherokee Red, Taliesin West") */
+  --accent-soft: #f6ebe8;
+  --text: #222;
+  --muted: #666;
+  --bg: #fdfcfa;
+  --border: #e5e1dc;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #d98b7c;      /* lighter Cherokee Red for dark backgrounds */
+    --accent-soft: #2b1d1a;
+    --text: #eee;
+    --muted: #aaa;
+    --bg: #161514;
+    --border: #333;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  margin: 0 0 0.25rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.tagline {
+  color: var(--muted);
+  font-size: 1.2rem;
+  margin: 0 0 1.5rem;
+}
+
+/* Next event callout */
+.next-event {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  background: var(--accent-soft);
+}
+.next-event p { margin: 0; }
+.next-event .label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.next-event .date {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0.25rem 0;
+}
+.next-event .details,
+.next-event .topic { color: var(--muted); }
+
+/* Past events */
+.past-events {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.past-events li {
+  display: flex;
+  gap: 1rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+.past-date {
+  flex: 0 0 5.5rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* FAQ */
+details {
+  border-bottom: 1px solid var(--border);
+  padding: 0.6rem 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+summary:hover { color: var(--accent); }
+details p { margin: 0.5rem 0 0.25rem; color: var(--muted); }
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}

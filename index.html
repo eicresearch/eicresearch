@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event Name</title>
+  <meta name="description" content="A recurring event at [Venue Name]. One sentence about what it is.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+
+    <!-- ========== TITLE & DESCRIPTION ========== -->
+    <header>
+      <h1>Event Name</h1>
+      <p class="tagline">A short tagline that sums up the event.</p>
+    </header>
+
+    <section class="about">
+      <p>
+        Describe the event here: what it is, who it's for, and what happens.
+        Keep it to a short paragraph or two. Mention the venue,
+        <strong>[Venue Name]</strong>, and anything people should know before showing up.
+      </p>
+    </section>
+
+    <!-- ========== NEXT EVENT (update this each time) ========== -->
+    <section class="next-event" aria-labelledby="next-heading">
+      <p class="label" id="next-heading">Next event</p>
+      <p class="date">Friday, January 15, 2027</p>
+      <p class="details">7:00 PM &middot; [Venue Name], [Street Address]</p>
+      <p class="topic">Topic: <em>To be announced</em></p>
+    </section>
+
+    <!-- ========== PAST EVENTS (add newest at the top) ========== -->
+    <section aria-labelledby="past-heading">
+      <h2 id="past-heading">Past events</h2>
+      <ul class="past-events">
+        <li><span class="past-date">Nov 2026</span> <span>Past topic title</span></li>
+        <li><span class="past-date">Oct 2026</span> <span>Past topic title</span></li>
+        <li><span class="past-date">Sep 2026</span> <span>Past topic title</span></li>
+      </ul>
+    </section>
+
+    <!-- ========== FAQ (copy a <details> block to add a question) ========== -->
+    <section aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+
+      <details>
+        <summary>Do I need to sign up in advance?</summary>
+        <p>Answer goes here.</p>
+      </details>
+
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>Answer goes here.</p>
+      </details>
+
+      <details>
+        <summary>Is there food and drink?</summary>
+        <p>Answer goes here.</p>
+      </details>
+
+      <details>
+        <summary>How do I get updates about future events?</summary>
+        <p>Answer goes here.</p>
+      </details>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Event Name</p>
+    </footer>
+
+  </main>
+</body>
+</html>
