@@ -77,8 +77,31 @@ h2 {
   font-weight: 700;
   margin: 0.25rem 0;
 }
-.next-event .details,
-.next-event .topic { color: var(--muted); }
+.next-event .details { color: var(--muted); }
+.next-event .topic {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--accent);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.next-event .topic em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+/* Instagram link */
+.social { margin: -0.5rem 0 2rem; }
+.social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.social a:hover { text-decoration: underline; }
+.social .icon { width: 1.4em; height: 1.4em; flex: none; }
 
 /* Past events */
 .past-events {
@@ -93,7 +116,8 @@ h2 {
   border-bottom: 1px dashed var(--border);
 }
 .past-date {
-  flex: 0 0 5.5rem;
+  flex: 0 0 7rem;
+  white-space: nowrap;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
