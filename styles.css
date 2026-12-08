@@ -89,6 +89,28 @@ h2 {
   font-style: normal;
   color: var(--accent);
 }
+.next-event .calendar { margin-top: 1rem; }
+
+/* Buttons (Add to calendar link, Sign up) */
+.button,
+.signup button {
+  display: inline-block;
+  font: inherit;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover,
+.signup button:hover { filter: brightness(1.1); }
+@media (prefers-color-scheme: dark) {
+  .button,
+  .signup button { color: #161514; }
+}
 
 /* Instagram link */
 .social { margin: 0 0 1.25rem; }
@@ -129,20 +151,6 @@ h2 {
   border-radius: 6px;
 }
 .signup input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
-.signup button {
-  font: inherit;
-  font-weight: 600;
-  padding: 0.5rem 1.25rem;
-  color: #fff;
-  background: var(--accent);
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-.signup button:hover { filter: brightness(1.1); }
-@media (prefers-color-scheme: dark) {
-  .signup button { color: #161514; }
-}
 
 /* Past events */
 .past-events {
